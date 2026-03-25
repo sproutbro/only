@@ -1,0 +1,18 @@
+.ui-card {
+    background: #2a2b30;
+    color: #eee;
+    padding: 16px;
+    border-radius: 12px;
+    margin: 12px;
+    max-width: 320px;
+}
+
+.c-title {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.c-body {
+    font-size: 13px;
+    color: var(--sub);
+}

@@ -1,0 +1,30 @@
+/* 🔥 layout default (좌측 aside) */
+.layout-default .l-body {
+    display: flex;
+}
+
+.layout-default .l-aside {
+    width: 200px;
+    display: block;
+}
+
+.layout-default .l-main {
+    flex: 1;
+}
+
+
+/* 🔥 layout center (완전 중앙) */
+.layout-center .l-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout-center .l-aside {
+    display: none;
+}
+
+.layout-center .l-main {
+    width: 600px;
+    background: #25262b;
+}

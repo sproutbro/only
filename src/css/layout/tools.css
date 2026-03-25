@@ -1,0 +1,40 @@
+.ui-tools {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+}
+
+.ui-tools button {
+    padding: 6px 12px;
+    background: #2a2b30;
+    color: #eee;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+
+/* default (현재 구조) */
+.layout-default .l-body {
+    display: flex;
+}
+
+.layout-default .l-aside {
+    width: 200px;
+}
+
+/* center (중앙 안정형) */
+.layout-center .l-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout-center .l-aside {
+    display: none;
+}
+
+.layout-center .l-main {
+    max-width: 800px;
+    width: 100%;
+}

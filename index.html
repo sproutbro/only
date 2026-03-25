@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <link rel="stylesheet" href="./src/css/reset.css">
+  <link rel="stylesheet" href="./src/css/layout/default.css">
+  <link rel="stylesheet" href="./src/css/layout/editor.css">
+  <link rel="stylesheet" href="./src/css/layout/mount.css">
+
+  <link rel="stylesheet" href="./src/css/components/card.css">
+  <link rel="stylesheet" href="./src/css/components/ui-ttols.css.css">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>only</title>
+</head>
+
+<body>
+
+  <div id="app">
+
+    <template id="tpl-layout">
+
+      <div class="l-root">
+
+        <header class="l-header" data-slot="header"></header>
+
+        <div class="l-body">
+
+          <aside class="l-aside" data-slot="aside"></aside>
+
+          <main class="l-main" data-slot="main"></main>
+
+        </div>
+
+        <footer class="l-footer" data-slot="footer"></footer>
+
+        
+      </div>
+    </template>
+
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+
+</body>
+
+</html>

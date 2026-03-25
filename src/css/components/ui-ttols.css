@@ -1,0 +1,23 @@
+.ui-tools {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 9999;
+}
+
+.ui-tools button {
+    padding: 6px 10px;
+    font-size: 12px;
+    background: #2a2b30;
+    color: #eee;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ui-tools button:hover {
+    background: #3a3b40;
+}

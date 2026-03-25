@@ -1,0 +1,31 @@
+ .l-root {
+     display: flex;
+     flex-direction: column;
+     height: 100vh;
+ }
+
+ .l-header,
+ .l-footer {
+     height: 48px;
+     display: flex;
+     align-items: center;
+     padding: 0 12px;
+     background: var(--panel);
+ }
+
+ .l-body {
+     flex: 1;
+     display: flex;
+ }
+
+ .l-aside {
+     width: 200px;
+     background: var(--panel);
+     padding: 12px;
+ }
+
+ .l-main {
+     flex: 1;
+     padding: 12px;
+ }
+ 
